@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-21",
+  "city": "İstanbul",
+  "events": [],
+  "certificates": [
+    {
+      "id": "elements-of-ai",
+      "title": "Elements of AI",
+      "provider": "Helsinki Üniversitesi",
+      "area": "Yapay zekâ (giriş)",
+      "duration": "yaklaşık 30 saat",
+      "language": "İngilizce",
+      "url": "https://www.elementsofai.com/"
+    },
+    {
+      "id": "kaggle-learn",
+      "title": "Kaggle Learn: Intro to Machine Learning ve diğer kısa kurslar",
+      "provider": "Kaggle",
+      "area": "Yapay zekâ, veri bilimi",
+      "duration": "kurs başına birkaç saat",
+      "language": "İngilizce",
+      "url": "https://www.kaggle.com/learn"
+    },
+    {
+      "id": "ms-learn-ai",
+      "title": "Microsoft Learn yapay zekâ eğitim yolları",
+      "provider": "Microsoft",
+      "area": "Yapay zekâ",
+      "duration": "değişken",
+      "language": "İngilizce / Türkçe",
+      "url": "https://learn.microsoft.com/training/"
+    },
+    {
+      "id": "hubspot-academy",
+      "title": "HubSpot Academy sertifikaları",
+      "provider": "HubSpot",
+      "area": "İşletme, pazarlama, satış",
+      "duration": "kurs başına birkaç saat",
+      "language": "İngilizce",
+      "url": "https://academy.hubspot.com/"
+    },
+    {
+      "id": "btk-akademi",
+      "title": "BTK Akademi eğitimleri",
+      "provider": "BTK",
+      "area": "İşletme, girişimcilik, yapay zekâ, yazılım",
+      "duration": "değişken",
+      "language": "Türkçe",
+      "url": "https://www.btkakademi.gov.tr/"
+    },
+    {
+      "id": "dw-nicos-weg",
+      "title": "Nicos Weg: sıfırdan Almanca (A1–B1)",
+      "provider": "Deutsche Welle",
+      "area": "Almanca",
+      "duration": "seviye başına haftalar",
+      "language": "Almanca (Türkçe arayüz seçilebilir)",
+      "url": "https://learngerman.dw.com/"
+    }
+  ],
+  "challenges": [
+    "Telefonu başka odaya bırak ve 30 dakika kitap oku.",
+    "20 dakika yürüyüşe çık; kulaklık yok.",
+    "Bugün hiç bilmediğin bir konu hakkında bir belgesel izle.",
+    "Uzun zamandır konuşmadığın birini ara.",
+    "Bir sayfa günlük yaz: bugün ne öğrendin?",
+    "Evde hiç denemediğin bir yemek yap.",
+    "Bir müzeye ya da sergiye git.",
+    "15 dakika Almanca çalış: Nicos Weg'den bir bölüm bitir.",
+    "10 yeni Almanca kelime yaz ve her biriyle bir cümle kur.",
+    "Almanca bir şarkı aç, sözlerini okuyarak dinle."
+  ]
+}

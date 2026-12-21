@@ -69,5 +69,278 @@
     "15 dakika Almanca çalış: Nicos Weg'den bir bölüm bitir.",
     "10 yeni Almanca kelime yaz ve her biriyle bir cümle kur.",
     "Almanca bir şarkı aç, sözlerini okuyarak dinle."
+  ],
+  "books": [
+    {
+      "id": "yeraltindan-notlar",
+      "title": "Yeraltından Notlar",
+      "author": "Fyodor Dostoyevski",
+      "genre": "Roman",
+      "why": "Kısa ama yoğun; Dostoyevski'nin düşünce dünyasına en hızlı giriş.",
+      "likeIf": [
+        "Fyodor Dostoyevski",
+        "Suç ve Ceza",
+        "Klasik"
+      ]
+    },
+    {
+      "id": "karamazov-kardesler",
+      "title": "Karamazov Kardeşler",
+      "author": "Fyodor Dostoyevski",
+      "genre": "Roman",
+      "why": "İnanç, suç ve aile üzerine yazarın en kapsamlı romanı.",
+      "likeIf": [
+        "Fyodor Dostoyevski",
+        "Suç ve Ceza"
+      ]
+    },
+    {
+      "id": "yabanci",
+      "title": "Yabancı",
+      "author": "Albert Camus",
+      "genre": "Roman",
+      "why": "Bir öğleden sonrada biten, uzun süre akılda kalan bir kitap.",
+      "likeIf": [
+        "Fyodor Dostoyevski",
+        "Franz Kafka",
+        "Dönüşüm",
+        "Felsefe"
+      ]
+    },
+    {
+      "id": "donusum",
+      "title": "Dönüşüm",
+      "author": "Franz Kafka",
+      "genre": "Roman",
+      "why": "Yüz sayfadan kısa; yabancılaşmayı en yalın anlatan metinlerden.",
+      "likeIf": [
+        "Albert Camus",
+        "Yabancı",
+        "Klasik"
+      ]
+    },
+    {
+      "id": "anna-karenina",
+      "title": "Anna Karenina",
+      "author": "Lev Tolstoy",
+      "genre": "Roman",
+      "why": "Uzun soluklu bir Rus klasiği; karakterleri çok canlı.",
+      "likeIf": [
+        "Fyodor Dostoyevski",
+        "Lev Tolstoy",
+        "Klasik"
+      ]
+    },
+    {
+      "id": "kurk-mantolu-madonna",
+      "title": "Kürk Mantolu Madonna",
+      "author": "Sabahattin Ali",
+      "genre": "Roman",
+      "why": "Türkçenin en çok okunan aşk romanlarından; kısa ve akıcı.",
+      "likeIf": [
+        "Sabahattin Ali",
+        "Roman"
+      ]
+    },
+    {
+      "id": "saatleri-ayarlama-enstitusu",
+      "title": "Saatleri Ayarlama Enstitüsü",
+      "author": "Ahmet Hamdi Tanpınar",
+      "genre": "Roman",
+      "why": "Bürokrasi ve modernleşme üzerine ince bir mizah.",
+      "likeIf": [
+        "Oğuz Atay",
+        "Tutunamayanlar",
+        "Ahmet Hamdi Tanpınar"
+      ]
+    },
+    {
+      "id": "tutunamayanlar",
+      "title": "Tutunamayanlar",
+      "author": "Oğuz Atay",
+      "genre": "Roman",
+      "why": "Zor ama karşılığını veren; Türk romanının dönüm noktalarından.",
+      "likeIf": [
+        "Ahmet Hamdi Tanpınar",
+        "Saatleri Ayarlama Enstitüsü",
+        "Oğuz Atay"
+      ]
+    },
+    {
+      "id": "1984",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Bilim kurgu",
+      "why": "Gözetim ve dil üzerine; bugün okununca daha da çarpıcı.",
+      "likeIf": [
+        "George Orwell",
+        "Hayvan Çiftliği",
+        "Aldous Huxley",
+        "Bilim kurgu"
+      ]
+    },
+    {
+      "id": "cesur-yeni-dunya",
+      "title": "Cesur Yeni Dünya",
+      "author": "Aldous Huxley",
+      "genre": "Bilim kurgu",
+      "why": "Zevkle yönetilen bir toplum; sonsuz kaydırma çağına tam oturuyor.",
+      "likeIf": [
+        "George Orwell",
+        "1984",
+        "Bilim kurgu"
+      ]
+    },
+    {
+      "id": "dune",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "genre": "Bilim kurgu",
+      "why": "Siyaset, ekoloji ve din üzerine kurulmuş büyük bir evren.",
+      "likeIf": [
+        "Isaac Asimov",
+        "Vakıf",
+        "Bilim kurgu"
+      ]
+    },
+    {
+      "id": "vakif",
+      "title": "Vakıf",
+      "author": "Isaac Asimov",
+      "genre": "Bilim kurgu",
+      "why": "Bir imparatorluğun çöküşünü matematikle öngörme fikri.",
+      "likeIf": [
+        "Frank Herbert",
+        "Dune",
+        "Isaac Asimov",
+        "Bilim kurgu"
+      ]
+    },
+    {
+      "id": "sifirdan-bire",
+      "title": "Sıfırdan Bire",
+      "author": "Peter Thiel",
+      "genre": "İşletme",
+      "why": "Kısa ve iddialı; yeni bir şey kurmak üzerine düşündürür.",
+      "likeIf": [
+        "Eric Ries",
+        "Yalın Girişim",
+        "İşletme",
+        "Girişimcilik"
+      ]
+    },
+    {
+      "id": "yalin-girisim",
+      "title": "Yalın Girişim",
+      "author": "Eric Ries",
+      "genre": "İşletme",
+      "why": "Bir iş fikrini küçük deneylerle sınamanın yöntemi.",
+      "likeIf": [
+        "Peter Thiel",
+        "Sıfırdan Bire",
+        "İşletme",
+        "Girişimcilik"
+      ]
+    },
+    {
+      "id": "iyiden-mukemmele",
+      "title": "İyiden Mükemmele",
+      "author": "Jim Collins",
+      "genre": "İşletme",
+      "why": "Şirketleri uzun vadede neyin ayırdığına dair klasik araştırma.",
+      "likeIf": [
+        "Sıfırdan Bire",
+        "Yalın Girişim",
+        "İşletme"
+      ]
+    },
+    {
+      "id": "hizli-ve-yavas-dusunme",
+      "title": "Hızlı ve Yavaş Düşünme",
+      "author": "Daniel Kahneman",
+      "genre": "Psikoloji",
+      "why": "Karar verirken nerede yanıldığımızı gösterir; işletme için de temel.",
+      "likeIf": [
+        "Daniel Kahneman",
+        "Psikoloji",
+        "İşletme",
+        "Ekonomi"
+      ]
+    },
+    {
+      "id": "atomik-aliskanliklar",
+      "title": "Atomik Alışkanlıklar",
+      "author": "James Clear",
+      "genre": "Kişisel gelişim",
+      "why": "Alışkanlık kurmanın pratik yolu; bu uygulamanın amacıyla aynı konu.",
+      "likeIf": [
+        "Cal Newport",
+        "Pür Dikkat",
+        "Kişisel gelişim",
+        "Psikoloji"
+      ]
+    },
+    {
+      "id": "pur-dikkat",
+      "title": "Pür Dikkat",
+      "author": "Cal Newport",
+      "genre": "Kişisel gelişim",
+      "why": "Dikkati dağıtmadan derin çalışmak üzerine.",
+      "likeIf": [
+        "James Clear",
+        "Atomik Alışkanlıklar",
+        "Kişisel gelişim"
+      ]
+    },
+    {
+      "id": "yasam-3-0",
+      "title": "Yaşam 3.0",
+      "author": "Max Tegmark",
+      "genre": "Yapay zekâ",
+      "why": "Yapay zekânın geleceğine dair anlaşılır bir tartışma.",
+      "likeIf": [
+        "Nick Bostrom",
+        "Süperzekâ",
+        "Yapay zekâ",
+        "Bilim"
+      ]
+    },
+    {
+      "id": "superzeka",
+      "title": "Süperzekâ",
+      "author": "Nick Bostrom",
+      "genre": "Yapay zekâ",
+      "why": "Daha ağır ve akademik; yapay zekâ riskleri tartışmasının temel kitabı.",
+      "likeIf": [
+        "Max Tegmark",
+        "Yaşam 3.0",
+        "Yapay zekâ"
+      ]
+    },
+    {
+      "id": "sapiens",
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "genre": "Tarih",
+      "why": "İnsanlık tarihine kuşbakışı; rahat okunur.",
+      "likeIf": [
+        "Yuval Noah Harari",
+        "Homo Deus",
+        "Tarih",
+        "Bilim"
+      ]
+    },
+    {
+      "id": "homo-deus",
+      "title": "Homo Deus",
+      "author": "Yuval Noah Harari",
+      "genre": "Tarih",
+      "why": "Sapiens'in devamı: teknoloji insanı nereye götürüyor?",
+      "likeIf": [
+        "Yuval Noah Harari",
+        "Sapiens",
+        "Yapay zekâ"
+      ]
+    }
   ]
 }
